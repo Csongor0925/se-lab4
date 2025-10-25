@@ -1,0 +1,4 @@
+# alternating SINGLE firing
+GT4500,10,0,10,0
+TORPEDO,SINGLE  # fires from primary
+TORPEDO,SINGLE  # fires from secondary
