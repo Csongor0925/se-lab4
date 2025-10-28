@@ -1,0 +1,3 @@
+# ALL: one empty -> overall success (at least one fires)
+GT4500,0,0,2,0
+TORPEDO,ALL
